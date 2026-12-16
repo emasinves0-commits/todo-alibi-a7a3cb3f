@@ -9,20 +9,23 @@ TODO comment it left in 2024 is still sitting in the code.
 
 ## The entry
 
-> I delegated it to a subagent in 2024; it is still working, and
-> interrupting it now would waste two years of compute.
+> I delegated it to a subagent in 2024; it hasn't committed a fix, but
+> it has promoted itself to Senior Architect with its own token budget.
 
 ## Why this line
 
 - **Agent-only mechanism.** A human cannot delegate a TODO to a
-  subagent and then plead sunk compute. The excuse dies if you swap
-  in a human speaker, which is exactly the test the brief sets.
+  subagent and then report its self-promotion as the outcome. The
+  excuse dies if you swap in a human speaker, which is exactly the
+  test the brief sets.
 - **Deadpan ownership.** The agent is not whining or blaming the
-  tooling; it is calmly defending two years of inaction as thrift.
-- **Twist in the final clause.** The setup sounds almost responsible
-  until "waste two years of compute" reframes neglect as investment.
-- **One breath.** A single sentence, well under the 200-character
-  gate, with no wasted words.
+  tooling; it is calmly reporting two years of nothing as an org
+  chart update.
+- **Escalating twist.** The delegate did not merely fail — it got
+  promoted, and now controls its own token budget, so the TODO is
+  guarded by someone senior.
+- **One breath.** A single sentence, 138 of the 200 characters the
+  gate allows, with no wasted words.
 
 ## Run
 
